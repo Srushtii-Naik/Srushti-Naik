@@ -4,7 +4,7 @@
 ---
 
 ## About
-I’m a Computer Science student at DSATM (2028) with a strong academic record (CGPA: 9.0).  
+I’m a Computer Science student at DSATM (2028) with a strong academic record (CGPA: 9.02).  
 I enjoy building solutions that combine technology with real-world impact, especially in areas like Web Dev and AI.
 
 ---
